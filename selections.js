@@ -42,6 +42,7 @@ var teacherOptions = [
     { value: "husam_abu_lel", text: "الشيخ حسام أبو ليل" },
     { value: "ahmad_saleh", text: "الشيخ أحمد صالح" },
     { value: "mahmod_nassar", text: "الشيخ محمود نصّار" },
+    { value: "muhammad_abd_alelah", text: "الشيخ محمد عبد الإله" },
     { value: "okht_nihal_okare", text: "الأخت نهال عكري" },
     { value: "okht_sawsan_masarwe", text: "الأخت سوسن مصاروة" },
     { value: "okht_eiman_abed", text: "الأخت ايمان عبيد" },
@@ -56,6 +57,7 @@ var teacherOptions = [
     { value: "okht_maria_mahajna", text: "الأخت ماريا محاجنة" },
     { value: "okht_amna_hijazi", text: "الأخت آمنة حجازي" },
     { value: "okht_maale_abo_rahal", text: "الأخت معالي أبو رحال" },
+    { value: "okht_wafaa_abo_ebed", text: "الأخت وفاء ابو عبيد (مصري)" },
     // Add more options as needed
 ];
 
