@@ -250,6 +250,34 @@ font-family: "STV", Times, serif;
       max-height: 100vh;
       margin: auto;
     }
+	
+	/* === FIX: prevent vertical text layout during drag === */
+.mydiv0_0 div,
+.mydiv1_0 div,
+.mydiv2_0 div,
+.mydiv3_0 div,
+.mydiv4_0 div,
+.mydiv5_0 div,
+.mydiv6_0 div,
+.mydiv7_0 div {
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.mydivheader0_0,
+.mydivheader1_0,
+.mydivheader2_0,
+.mydivheader3_0,
+.mydivheader4_0,
+.mydivheader5_0,
+.mydivheader6_0,
+.mydivheader7_0 {
+  display: inline-block;
+  white-space: nowrap;
+  min-width: 1em;
+}
+
   </style>
   <body>
     <div  id="all_ads" align="right" class="all_ads">
