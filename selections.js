@@ -56,6 +56,7 @@ var teacherOptions = [
     { value: "okht_maria_mahajna", text: "الأخت ماريا محاجنة" },
     { value: "okht_amna_hijazi", text: "الأخت آمنة حجازي" },
     { value: "okht_maale_abo_rahal", text: "الأخت معالي أبو رحال" },
+    { value: "okht_hoda_eisa", text: "الأخت هدى عيسى" },
     // Add more options as needed
 ];
 
